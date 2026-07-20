@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "create-block/hero-block",
+	"version": "1.0.0",
+	"title": "Hero Block",
+	"category": "design",
+	"icon": "cover-image",
+	"description": "A customizable Hero section with heading, subtitle, button and background image.",
+	"keywords": [
+		"hero",
+		"banner",
+		"cover",
+		"cta"
+	],
+	"textdomain": "hero-block",
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Hero Heading"
+		},
+		"subtitle": {
+			"type": "string",
+			"default": "Write your subtitle here..."
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Learn More"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": "#"
+		},
+		"backgroundImage": {
+			"type": "string",
+			"default": ""
+		},
+		"textAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"overlayColor": {
+			"type": "string",
+			"default": "rgba(0,0,0,0.5)"
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css"
+}
